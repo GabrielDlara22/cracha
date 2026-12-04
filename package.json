@@ -1,0 +1,14 @@
+{
+  "name": "cracha",
+  "version": "1.0.0",
+  "description": "Um Active Directory simulado no navegador, com telas no formato do Windows Server, PowerShell de verdade (pipeline, -Filter, Import-Csv) e um curso completo para quem nunca administrou um domínio. Zero dependências.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["active-directory", "windows-server", "powershell", "gpo", "group-policy", "ntfs", "dns", "sysadmin", "education", "simulation"]
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crachá — aprenda Active Directory do zero, num domínio de verdade</title>
+  <meta name="description" content="Active Directory simulado no navegador, com as telas no formato do Windows Server, PowerShell com pipeline e um curso completo: usuários, grupos AGDLP, OUs, GPOs, permissões NTFS, DNS e segurança." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="src/ui/style.css" />
+  <link rel="stylesheet" href="src/ui/win.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="34" height="34" />
+      <div><strong>Crachá</strong><small>aprenda Active Directory do zero, num domínio de verdade</small></div>
+    </div>
+    <div class="mode" role="tablist" aria-label="Modo">
+      <button data-mode="aula" class="on">📚 Aula</button>
+      <button data-mode="lab">🧪 Laboratório livre</button>
+    </div>
+    <div class="device"><span>Logado em <b>DC01</b> como <code>CAFEBRASIL\Administrator</code></span></div>
+  </header>
+
+  <div class="layout" id="layout">
+    <aside class="lesson" id="lesson"></aside>
+    <section class="stage" id="stage"></section>
+  </div>
+
+  <button class="show-lesson" id="show-lesson" hidden>📚 Mostrar a aula ▶</button>
+  <div class="toast" id="toast" hidden></div>
+
+  <script type="module" src="src/ui/main.js"></script>
+</body>
+</html>
